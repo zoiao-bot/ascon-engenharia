@@ -1,22 +1,19 @@
 IMAGENS ILUSTRATIVAS — DEMONSTRAÇÃO ASCON
 
-As fotografias desta demonstração são ilustrativas e NÃO representam obras executadas pela ASCON.
+As fotografias são referências visuais e NÃO representam obras executadas pela ASCON. Elas são carregadas de seus respectivos servidores; portanto, exigem conexão com a internet.
 
-1) Complexo industrial com silos e guindastes
-Autor: Fujiphilm, Unsplash
-Página: https://unsplash.com/photos/industrial-complex-with-silos-and-construction-cranes-QXikw20RjGk
-Licença indicada na página: Unsplash License
+1) Silos / armazenagem de grãos (hero e card)
+Fonte: SGS Portugal — fotografia de instalação de armazenagem de grãos.
+URL: https://www.sgs.com/en-pt/service-groups/feed-farm-and-agriculture
+Imagem direta: https://imgix-prod.sgs.com/-/media/sgscorp/images/temporary/aerial-shot-of-grain-storage-facility.cdn.en-PT.1.jpg?auto=format&crop=edges&fit=crop&h=900&w=1600
 
 2) Interior de galpão industrial
-Autor: Declan Sun, Unsplash
-Página: https://unsplash.com/photos/large-empty-industrial-warehouse-interior-with-metal-beams-and-windows-g_dK-Zt9ss0
-Licença indicada na página: Unsplash License
+Autor: Declan Sun, Unsplash.
+Página da foto: https://unsplash.com/photos/large-empty-industrial-warehouse-interior-with-metal-beams-and-windows-g_dK-Zt9ss0
+Licença indicada na página: Unsplash License.
 
-3) Canteiro de obras com estrutura metálica
-Autor: david Griffiths, Unsplash
-Página: https://unsplash.com/photos/a-construction-site-with-a-large-metal-structure-in-the-background-TKMIUzz9vD0
-Licença indicada na página: Unsplash License
+3) Estrutura metálica de galpão em construção
+Fonte: SteelConstruction.info.
+Imagem: https://steelconstruction.info/upload/Wiki-Files/c/cf/Magna_Park_Lutterworth_Leicestershire-1.jpg
 
-As imagens são carregadas diretamente dos servidores do Unsplash. Se a foto não carregar, verifique a conexão com a internet.
-
-Antes de publicar como site oficial, confirme as licenças/atribuições exigidas, os dados de contato e todo o conteúdo institucional com a empresa.
+Antes de publicar como site oficial, confirme autorização/condições de uso das imagens, dados de contato e conteúdo institucional com a empresa.
