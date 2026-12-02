@@ -1,0 +1,20 @@
+ASCON ENGENHARIA — DEMONSTRAÇÃO CONCEITUAL
+
+Arquivos:
+- index.html: página principal
+- styles.css: identidade visual e layout responsivo
+- script.js: menu mobile e ano automático
+- assets/logo.svg e favicon.svg: marca gráfica conceitual
+
+IMPORTANTE ANTES DE ENVIAR/PUBLICAR:
+1. Esta é uma demonstração independente, não um site oficial nem um trabalho aprovado pela ASCON.
+2. O conteúdo foi montado com base em informações públicas encontradas em diretórios: atuação listada em galpões graneleiros, obras residenciais/prediais e armazenagem de grãos; localização em Balsas-MA.
+3. Confirme com a empresa os serviços, textos, telefone e e-mail. Fontes públicas apresentam mais de um telefone.
+4. Não há fotos reais de obras nem portfólio atribuído à empresa. As imagens são ilustrações CSS/SVG originais.
+5. A marca ASCON foi redesenhada apenas como conceito. Substitua pela logo oficial se a empresa autorizar.
+6. Para publicar, envie a pasta completa para a hospedagem. Não publique como site oficial sem autorização.
+
+Contato usado como placeholder demonstrativo:
+E-mail: asconltda@gmail.com
+WhatsApp: +55 99 98839-5885
+Confirme ambos antes de utilizar.
